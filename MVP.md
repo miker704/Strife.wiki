@@ -1,8 +1,14 @@
 # MVP for Strife
+ >  Discord - "disagreement between people."
+
+ >  Synonym Strife - "angry or bitter disagreement over fundamental issues; conflict"
+
 Strife is a Clone of the website/app Discord which in the past two years has become one of the most popular messaging apps ever. Strife intends to mimic the initial/ basic features of Discord.
 
 
 ### 1). APP hosted on Heroku service ...? ???? ?
+- Get the app hosted live on Heroku webservice 
+- Workout any bugs that present itself before the end of the same day it gets hosted
 
 ### 2). User Account Creation/Sign up, Sign in, User Authentication, default sign in account
 - Users can sign up/in with their own account credentials
@@ -30,6 +36,7 @@ Strife is a Clone of the website/app Discord which in the past two years has bec
 - users can create/delete/edit their messages
 
 ### 7). Production README ... ???
+- create a production level README file after the project is near/fully complete
 
 ### 8). Bonus feature (if enough time is left)
 - using Discords own Api library create a bot that can automatically send messages in a server 
