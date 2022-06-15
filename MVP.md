@@ -29,9 +29,9 @@ Strife is a Clone of the website/app Discord which in the past two years has bec
 - users can message other users if they belong to the same server/channel
 - users can create/delete/edit their messages
 
-7). Production README ... ???
+### 7). Production README ... ???
 
-8). Bonus feature (if enough time is left)
+### 8). Bonus feature (if enough time is left)
 - using Discords own Api library create a bot that can automatically send messages in a server 
 - proposed tech used tbd 
 
