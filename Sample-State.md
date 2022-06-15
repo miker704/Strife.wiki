@@ -67,6 +67,11 @@
             }
         }
     },
+
+        ui: {
+            loading: false,
+            modal: false
+        },
   	session: {
     		currentUserId: 1
   	},
