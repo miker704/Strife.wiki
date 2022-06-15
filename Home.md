@@ -1,5 +1,7 @@
 Welcome to the Strife wiki!
+
 [Live Link](https://github.com/miker704/Strife)
+
 # Strife Design Documents
 
 - [MVP List](https://github.com/miker704/Strife/wiki/MVP)
