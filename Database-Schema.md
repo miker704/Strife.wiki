@@ -38,7 +38,7 @@
 | `updated_at`    | datetime      | not null                     |
 
 - `channel_name` every server has at least one server 
-- `server_id`  refers to the `server that this channel belongs to`
+- `server_id`  refers to the `server` that this channel belongs to`
 
 ### `messages` 
 
@@ -52,9 +52,9 @@
 | `created_at`    | datetime      | not null                     |
 | `updated_at`    | datetime      | not null                     |
 
-- `sender_id` references `to the user that sent the message`
-- `channel_id` references `channel id where the message is sent on the server`
-- `parent_message_id` references `to the first message in a reply message tree 
+- `sender_id` references to the `user_id` that sent the message
+- `channel_id` references `channel id` where the message is sent on the server
+- `parent_message_id` references to the first message in a reply message tree 
 
 ### `Direct_messages` 
 
@@ -83,7 +83,7 @@
 | `updated_at`    | datetime      | not null                     |
 
 - `status`  is a bool that indicates incoming, outgoing, and friends
-- `user_id` and `friend_id` references `users`
+- `user_id` and `friend_id` references `user accounts`
 
 ### `server_memberships` 
 
