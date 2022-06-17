@@ -56,8 +56,7 @@
 - `channel_id` references `channel id where the message is sent on the server`
 - `parent_message_id` references `to the first message in a reply message tree 
 
-### `direct_messages` -direct messages will operate the same way as regular messages except with one exception  is that they are sent not 
-throught the need of being joined to a server but user to user privately 
+### `Direct_messages` 
 
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
@@ -69,7 +68,8 @@ throught the need of being joined to a server but user to user privately
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-- `direct_msg_id` references `each individual direct message being sent`
+- `direct_msg_id` references each individual direct message being sent
+- direct messages will operate the same way as regular messages do,  except they are sent user to user privately 
 
 ### `friendships` 
 
