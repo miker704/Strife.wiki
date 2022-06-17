@@ -6,16 +6,16 @@
 Strife is a Clone of the website/app Discord which in the past two years has become one of the most popular messaging apps ever. Strife intends to mimic the initial/ basic features of Discord.
 
 
-### 1). APP hosted on Heroku service ...? ???? ?
+### 1). APP hosted on Heroku service ...? ???? ? (Done by Tuesday morning 6/21/22)
 - Get the app hosted live on Heroku webservice 
 - Workout any bugs that present itself before the end of the same day it gets hosted
 
-### 2). User Account Creation/Sign up, Sign in, User Authentication, default sign in account
+### 2). User Account Creation/Sign up, Sign in, User Authentication, default sign in account (Done by Monday morning 6/20/22)
 - Users can sign up/in with their own account credentials
 - Users with an account can login and create/delete their own server, message other users, chat, video call, etc
 - A demo account to be made for default sign in to browse the app
 
-### 3). Server Setup
+### 3). Server Setup 
 - Logged in users can create/join/leave/delete servers
 - Servers can be set to be public or private
 - users that own the server can delete, or add/ remove server features
