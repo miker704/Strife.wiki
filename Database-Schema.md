@@ -83,7 +83,7 @@
 | `updated_at`    | datetime      | not null                     |
 
 - `status`  is a bool that indicates incoming, outgoing, and friends
-- `user_id` and `freind_id` references `users`
+- `user_id` and `friend_id` references `users`
 
 ### `server_memberships` 
 
