@@ -18,10 +18,18 @@
 | `created_at`      | datetime    | not null                |
 | `updated_at`      | datetime    | not null                |
 
-- `email`, `username`,`session_token`,`strife_id_tag` are unique 
-- `password` has a minimum length of 8 chars
-- `strife_id_tag` is a 4 character length string with digits ranging from 0000 - 9999. 
-- `color_tag` is a number between 1 - 10 auto generated only the bot account can have the value of 10.
+* Index on `email`, `username`,`session_token`,`strife_id_tag` and are unique 
+* Index on `username` and `strife_id_tag` together and is unique.
+
+* ```username``` length is between 2 and 32 characters.
+* ```username```, ```uniqueness: {scope: :strife_id_tag}```
+* ```email``` is unique with a max length of 320 characters, currently validated ```{with: /\A[\w+-.]+@[a-z\d-]+(.[a-z\d-]+)*.[a-z]+\z/i,}```
+* ```phone_number``` can be null but is validated with a regex ```{with:/\+\d{1}\d{3}\d{3}\d{4}/}``` with a length of 12 chars.
+* `password` has a minimum length of 8 chars and a mx  length of 72 characters.
+* `strife_id_tag` is a 4 character length string with digits ranging from 0000 - 9999. Initialized after user is created
+* `color_tag` is a number between 1 - 10 auto generated only the bot account can have the value of 10. Initialized after user is created
+
+
 * ```has_many```:
   * ```owned_servers```
   * ```server_memberships```
