@@ -22,6 +22,31 @@
 - `password` has a minimum length of 8 chars
 - `strife_id_tag` is a 4 character length string with digits ranging from 0000 - 9999. 
 - `color_tag` is a number between 1 - 10 auto generated only the bot account can have the value of 10.
+* ```has_many```:
+  * ```owned_servers```
+  * ```server_memberships```
+  * ```dm_memberships```
+  * ```owned_dm_servers```
+  * ```dm_servers```
+  * ```messages```
+  * ```dm_messages```
+  * ```dm_members```
+  * ```servers_joined```
+  * ```channel_memberships```
+  * ```server_co_members```
+  * ```channel_joined```
+  * ```owned_channels```
+  * ```friendships```
+    * ```friends, -> {where friendships: { friend_request_status: 3}}```
+    * ```outgoing_friend_requests, -> {where friendships: { friend_request_status: 1}}```
+    * ```incoming_friend_requests, -> {where friendships: { friend_request_status: 2}}```
+    * ```blocked_users, -> {where friendships: { friend_request_status: -1}}```
+    * ``` blocked_by, -> {where friendships: { friend_request_status: -2}}```
+* ```has_one_attached```:
+  * ```photo```
+  * ```user_Banner```
+
+
 
 ### `servers`
 
