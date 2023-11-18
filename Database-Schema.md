@@ -1,18 +1,27 @@
+## DB Schema current as of 11/18/2023
+
 ### `users`
 
 | **Column Name** | **Data Type** | **Details**             |
 |-----------------|---------------|-------------------------|
-| `id`              | integer       | primary key, not null   |
-| `username`        | string        | index, not null         |
-| `tags`             | string        | not null, min: 4        |
-| `email`           | string        | unique, index, not null |
-| `password_digest` | string        | not null                |
-| `session_token`   | string        | unique, index, not null |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
+| `id`              | bigint      | not null, primary key   |
+| `username`        | string      | index, not null         |
+| `birthday`        | date        | not null                |
+| `color_tag`       | integer     | not null                |
+| `email`           | string      | unique, index, not null |
+| `online`          | boolean     | default(FALSE), not null|
+| `strife_id_tag`   | string      | unique, index, not null | 
+| `profile_pic_url` | string      | can be null/blank       |
+| `phone_number`    | string      | can be null/blank       |
+| `password_digest` | string      | not null                |
+| `session_token`   | string      | unique, index, not null |
+| `created_at`      | datetime    | not null                |
+| `updated_at`      | datetime    | not null                |
 
-- `email`, `username`, and `session_token` are unique 
+- `email`, `username`,`session_token`,`strife_id_tag` are unique 
 - `password` has a minimum length of 8 chars
+- `strife_id_tag` is a 4 character length string with digits ranging from 0000 - 9999. 
+- `color_tag` is a number between 1 - 10 auto generated only the bot account can have the value of 10.
 
 ### `servers`
 
