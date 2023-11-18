@@ -135,7 +135,7 @@
 
     * `create_Default_Channel` upon server creation one general channel is created regardless of the server creation template being used. the server owner is also given a channel membership to this channel.
     * `create_OwnerShip`  when creating a server the user that created is the server owner and is given a membership to it
-    * `generate_Server_Invitation_Code` scans all servers created through $TRIFE and generates a string using a prepended url: 'https://strife.gg/'+ `SecureRandom.hex()` which is a unique invite code for the server. the reason why server invites are not unique is that they can be set to change after a certain time has passed and can be changed by the owner (will be implemented in $TR!F3-v5)
+    * `generate_Server_Invitation_Code` scans all servers created through $TRIFE and generates a string using a prepended url: https: //strife.gg/+ `SecureRandom.hex()` which is a unique invite code for the server. the reason why server invites are not unique is that they can be set to change after a certain time has passed and can be changed by the owner (will be implemented in $TR!F3-v5)
 
 ### `server_membership`
 
