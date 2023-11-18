@@ -1,6 +1,8 @@
 Welcome to the Strife wiki!
 
-[Live Link](https://github.com/miker704/Strife)
+[LIVE LINK - Heroku.com (Main Deployment)](https://strife-v1.herokuapp.com/)
+[Live Link - Render.com (Alternative Deployment)](https://strife.onrender.com/)
+[Repository Link](https://github.com/miker704/Strife)
 
 # Strife Design Documents
 
